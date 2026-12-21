@@ -105,26 +105,6 @@ if __name__ == "__main__":
         escapeShip.points
     )
 
-
-###################################### CREATING THE GUI ######################################
-#main window for the GUI
-root = tk.Tk()
-
-#Title
-root.title("Escape the Hive Ambush")
-#Creates label for the stats
-status = tk.Label(root, font =("arial", 12, "bold"))
-#places the label in the GUI window
-status.pack(pady = 10)
-#create a text box to display the crew members
-listbox = tk.Listbox(root, width = 80, height = 20, font = ("Courier", 10), exportselection=False)
-listbox.pack(pady=10)
-log = tk.Text(root, width = 60, height = 10, bg = "black", fg = "lime")
-#puts log into the GUI
-log.pack(pady=10)
-
-#Updates status
-def refresh(message):
     #chosen crew member
     pick = listbox.curselection()
     #clear the list and updates them
